@@ -1,15 +1,15 @@
 [
   {
-    "id": "ekfkkf",
-    "key": "TestV5",
+    "id": "null",
+    "key": "null",
     "expiresAt": "2026-12-30",
     "revoked": false,
     "disabledReason": "Payment required."
   },
   {
-    "id": "qkdufuk",
-    "key": "TestV6",
-    "expiresAt": "2026-12-30",
+    "id": "null",
+    "key": "null",
+    "expiresAt": "Lifetime",
     "revoked": false,
     "disabledReason": "Payment required."
   }
