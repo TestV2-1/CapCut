@@ -10,8 +10,8 @@
     "id": "*",
     "key": "sayedcut",
     "expiresAt": "2027-1-20",
-    "revoked": false,
-    "disabledReason": "Payment required."
+    "revoked": true,
+    "disabledReason": "😜😁"
   },
   {
     "id": "null",
